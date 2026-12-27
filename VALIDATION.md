@@ -1,8 +1,10 @@
 # Halo validation
 
-## Build and startup
+## 1.11.0 Release checks
 
-The solution compiled on x64 Windows with .NET SDK 8.0.428. A self-contained Debug publish produced `artifacts/Halo-radial/Halo.exe`. The first instance stayed running without a main window, and a second instance exited with code 0. The project uses ImageSharp 4.1.4. Its Debug license warning is expected on a machine without a Six Labors key. The NuGet advisory restore completed without advisory warnings.
+The Windows x64 Release build uses SkiaSharp 4.159.0 and Windows imaging codecs. The default suite passed, including generated DWG and DXF drawings, same-format batches, malformed files, cancellation, TGA pixels, EXIF orientation, BMP and GIF transparency, multipage TIFF and GIF input, ICO and CUR, and PDF page rendering. Extended checks passed with local HEIC and HEIF samples, FFmpeg and ffprobe, LibreOffice document export, SVG rendering and archive samples. No live CNC workflow was tested. Verify manufacturing drawings independently.
+
+## Earlier validation
 
 ## Conversion checks
 
