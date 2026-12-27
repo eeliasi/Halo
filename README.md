@@ -16,12 +16,20 @@ https://github.com/user-attachments/assets/e83a86f7-2a46-4899-8956-3a67363ed3b5
 
 ## Downloads
 
+[Download 1.11.0 CAD preview source](Halo-radial-source.zip) · Build instructions and MIT notices are inside.
+
 | Version | Windows x64 | Source |
 | --- | --- | --- |
-| **1.10.0** (latest) | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.10.0/Halo.exe) | [Current source](https://github.com/eeliasi/Halo/releases/download/v1.10.0/Halo-radial-source.zip) |
+| **1.10.0** (latest) | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.10.0/Halo.exe) | [1.10.0 source](https://github.com/eeliasi/Halo/releases/download/v1.10.0/Halo-radial-source.zip) |
 | 1.0.0 | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.0.0/Halo.exe) | [Original source](https://github.com/eeliasi/Halo/releases/download/v1.0.0/Halo-source.zip) |
 
 [View all 25 releases](https://github.com/eeliasi/Halo/releases).
+
+## 1.11.0 CAD source preview
+
+Drag one DWG or DXF drawing into Halo and choose the opposite format. Select several drawings of the same format to get a folder of converted files. Processing stays local. The 1.10.0 executable does not include CAD support.
+
+This preview targets simple drawings. Unsupported entities or versions can cause conversion to fail. Keep the original and verify units, scale, dimensions and closed contours in a CAD viewer before cutting or machining. Halo is independent of Autodesk.
 
 ## Features
 
