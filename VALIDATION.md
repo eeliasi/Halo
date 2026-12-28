@@ -1,5 +1,11 @@
 # Halo validation
 
+## 1.11.2 CAD checks
+
+Run `dotnet run --project Halo.Checks -c Release -- --cad-audit drawing.dwg` to check the recovery ZIP and compare the extracted DXF with the DWG. A local AC1021 drawing included 270 entities, 25 visual styles, two detail view styles, two section view styles and one cell style map. All 36 pre-existing unresolved references retained their IDs. The original inside the ZIP matched byte for byte. An independent ezdxf 1.4.5 audit found no errors or repairs. Fourteen hatch arc endpoints wrapped by one turn. All 149 hatch arcs retained direction and sweep within numerical tolerance.
+
+These checks cover decoded fields and supported geometry. The ZIP preserves the original for exact recovery. DXF alone cannot guarantee that, and other applications can discard custom metadata. Reverse conversions can change DWG header defaults. Rendering and manufacturing workflows were not tested.
+
 ## 1.11.1 CAD checks
 
 A local DWG with visual styles and named colors converted to DXF. The converter compared entity handles, layers, block origins, placements, curve parameters, vertices, hatch edges, viewport geometry and wipeout outlines with the original using ACadSharp. An automated negative test moved one line endpoint without changing the entity count and verified rejection. This is not independent CAD or machining validation.

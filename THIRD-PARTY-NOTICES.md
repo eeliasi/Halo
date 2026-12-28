@@ -47,7 +47,7 @@ FFmpeg and LibreOffice are optional external programs distributed separately und
 
 ## CAD
 
-[ACadSharp 3.8.67](https://github.com/DomCR/ACadSharp/tree/66e5ca98e93ee7de7a68ef661d64d8acc01a16e7) (package copyright © 2026 Albert Domenech) includes [CSUtilities](https://github.com/DomCR/CSUtilities/tree/19ed548e34623a07cc440bb1dae080cd94e6b076). Both use the MIT license. Preserve these notices with distributions.
+[ACadSharp 3.8.67](https://github.com/DomCR/ACadSharp/tree/66e5ca98e93ee7de7a68ef661d64d8acc01a16e7) (package copyright © 2026 Albert Domenech) includes [CSUtilities](https://github.com/DomCR/CSUtilities/tree/19ed548e34623a07cc440bb1dae080cd94e6b076). Halo builds a modified copy from the included vendor sources with CAD reading, writing and verification changes. Both use the MIT license. Preserve these notices with distributions.
 
 ### ACadSharp
 

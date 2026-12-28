@@ -1,8 +1,8 @@
 <p align="center"><img src="Halo.png" width="128" alt="Halo logo"></p>
 <h1 align="center">Halo</h1>
 <p align="center"><strong>Drag. Convert. Drop.</strong><br>Native file conversion for Windows.</p>
-<p align="center"><img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4" alt="Windows"> <img src="https://img.shields.io/badge/.NET-8-512BD4" alt=".NET 8"> <a href="https://github.com/eeliasi/Halo/releases/tag/v1.11.1"><img src="https://img.shields.io/badge/Release-1.11.1-FFCD59" alt="Release 1.11.1"></a></p>
-<p align="center"><a href="#demo">Demo</a> Ã‚Â· <a href="#downloads">Download</a> Ã‚Â· <a href="#features">Features</a> Ã‚Â· <a href="#how-it-works">How it works</a> Ã‚Â· <a href="#release-history">Release history</a></p>
+<p align="center"><img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4" alt="Windows"> <img src="https://img.shields.io/badge/.NET-8-512BD4" alt=".NET 8"> <a href="https://github.com/eeliasi/Halo/releases/tag/v1.11.2"><img src="https://img.shields.io/badge/Release-1.11.2-FFCD59" alt="Release 1.11.2"></a></p>
+<p align="center"><a href="#demo">Demo</a> · <a href="#downloads">Download</a> · <a href="#features">Features</a> · <a href="#how-it-works">How it works</a> · <a href="#release-history">Release history</a></p>
 
 Halo makes file conversion part of a normal Windows drag-and-drop operation. Hold Caps Lock to open a golden radial menu, select a format, and drop the converted file at its destination.
 
@@ -18,7 +18,8 @@ https://github.com/user-attachments/assets/e83a86f7-2a46-4899-8956-3a67363ed3b5
 
 | Version | Windows x64 | Source |
 | --- | --- | --- |
-| **1.11.1** (latest) | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.11.1/Halo.exe) | [Source](https://github.com/eeliasi/Halo/releases/download/v1.11.1/Halo-radial-source.zip) |
+| **1.11.2** (latest) | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.11.2/Halo.exe) | [Source](https://github.com/eeliasi/Halo/releases/download/v1.11.2/Halo-radial-source.zip) |
+| 1.11.1 | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.11.1/Halo.exe) | [Source](https://github.com/eeliasi/Halo/releases/download/v1.11.1/Halo-radial-source.zip) |
 | 1.11.0 | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.11.0/Halo.exe) | [Source](https://github.com/eeliasi/Halo/releases/download/v1.11.0/Halo-radial-source.zip) |
 | 1.10.0 | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.10.0/Halo.exe) | [1.10.0 source](https://github.com/eeliasi/Halo/releases/download/v1.10.0/Halo-radial-source.zip) |
 | 1.0.0 | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.0.0/Halo.exe) | [Original source](https://github.com/eeliasi/Halo/releases/download/v1.0.0/Halo-source.zip) |
@@ -29,7 +30,9 @@ https://github.com/user-attachments/assets/e83a86f7-2a46-4899-8956-3a67363ed3b5
 
 Drag one DWG or DXF drawing into Halo and choose the opposite format. Select several drawings of the same format to get a folder of converted files. Processing stays local.
 
-Halo can omit unsupported display styles when exporting DXF. It verifies supported geometry and warns when shading may change. If verification fails, conversion stops.
+For a single DWG, choose **DWG+DXF** for a ZIP containing the original and the conversion. Halo reopens it and verifies both files byte for byte. The ZIP contains the full original, including private details. Choose **DXF** to export only the conversion. Both outputs can contain author, application and revision metadata. Review them before sharing.
+
+Halo checks supported geometry, styles, references and metadata. A detected mismatch stops export. The AC1021 (2007) reader supports detail views, section views and cell style maps. DWG-specific metadata uses a Halo XRECORD which other programs may ignore or remove. A standalone DXF cannot guarantee complete recovery.
 
 CAD support targets simple drawings. Unsupported entities or versions can cause conversion to fail. Keep the original and verify units, scale, dimensions and closed contours in a CAD viewer before cutting or machining. Halo is independent of Autodesk.
 
@@ -55,7 +58,7 @@ If Windows cannot complete the drop, Halo saves the output beside the source wit
 | Category | Examples |
 | --- | --- |
 | Images | PNG, JPEG, WebP, GIF, TIFF, HEIC, SVG, ICO, CUR |
-| CAD | DWG â†” DXF |
+| CAD | DWG ↔ DXF |
 | Media | MP4, MOV, MKV, WebM, MP3, WAV, FLAC, AAC |
 | Documents | DOCX, PPTX, PDF, TXT, Markdown, HTML |
 | Archives | ZIP, 7Z, TAR, TAR.GZ, RAR input |
@@ -84,8 +87,9 @@ Semantic version numbers were assigned retrospectively to recovered Windows x64 
 
 | Version | Changes |
 | --- | --- |
+| [1.11.2](https://github.com/eeliasi/Halo/releases/tag/v1.11.2) | Verified DWG recovery ZIP and AC1021 style support |
 | [1.11.1](https://github.com/eeliasi/Halo/releases/tag/v1.11.1) | DXF visual-style compatibility and geometry verification |
-| [1.11.0](https://github.com/eeliasi/Halo/releases/tag/v1.11.0) | DWG â†” DXF, batch drawings, key-free Release builds |
+| [1.11.0](https://github.com/eeliasi/Halo/releases/tag/v1.11.0) | DWG ↔ DXF, batch drawings, key-free Release builds |
 | [1.10.0](https://github.com/eeliasi/Halo/releases/tag/v1.10.0) | Numbered PDF page export |
 | [1.9.0](https://github.com/eeliasi/Halo/releases/tag/v1.9.0) | Tall PDF PNG export |
 | [1.8.0](https://github.com/eeliasi/Halo/releases/tag/v1.8.0) | Batch image conversion |
@@ -119,4 +123,4 @@ Semantic version numbers were assigned retrospectively to recovered Windows x64 
 
 ## License and credits
 
-Halo is a personal, noncommercial portfolio project. Copyright Ã‚Â© 2026 Ethan Eliasi. Third-party components have their own licenses. Cursor artwork credits, package information and available original license texts are provided in [Third-party notices](THIRD-PARTY-NOTICES.md) and [dependency license files](dependency-licenses.zip). Historical releases are development builds.
+Halo is a personal, noncommercial portfolio project. Copyright © 2026 Ethan Eliasi. Third-party components have their own licenses. Cursor artwork credits, package information and available original license texts are provided in [Third-party notices](THIRD-PARTY-NOTICES.md) and [dependency license files](dependency-licenses.zip). Historical releases are development builds.
