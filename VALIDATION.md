@@ -1,5 +1,9 @@
 # Halo validation
 
+## 1.11.1 CAD checks
+
+A local DWG with visual styles and named colors converted to DXF. The converter compared entity handles, layers, block origins, placements, curve parameters, vertices, hatch edges, viewport geometry and wipeout outlines with the original using ACadSharp. An automated negative test moved one line endpoint without changing the entity count and verified rejection. This is not independent CAD or machining validation.
+
 ## 1.11.0 Release checks
 
 The Windows x64 Release build uses SkiaSharp 4.159.0 and Windows imaging codecs. The default suite passed, including generated DWG and DXF drawings, same-format batches, malformed files, cancellation, TGA pixels, EXIF orientation, BMP and GIF transparency, multipage TIFF and GIF input, ICO and CUR, and PDF page rendering. Extended checks passed with local HEIC and HEIF samples, FFmpeg and ffprobe, LibreOffice document export, SVG rendering and archive samples. No live CNC workflow was tested. Verify manufacturing drawings independently.
