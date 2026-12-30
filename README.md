@@ -1,7 +1,7 @@
 <p align="center"><img src="Halo.png" width="128" alt="Halo logo"></p>
 <h1 align="center">Halo</h1>
 <p align="center"><strong>Drag. Convert. Drop.</strong><br>Native file conversion for Windows.</p>
-<p align="center"><img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4" alt="Windows"> <img src="https://img.shields.io/badge/.NET-8-512BD4" alt=".NET 8"> <a href="https://github.com/eeliasi/Halo/releases/tag/v1.11.2"><img src="https://img.shields.io/badge/Release-1.11.2-FFCD59" alt="Release 1.11.2"></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4" alt="Windows"> <img src="https://img.shields.io/badge/.NET-8-512BD4" alt=".NET 8"> <a href="https://github.com/eeliasi/Halo/releases/tag/v1.12.0"><img src="https://img.shields.io/badge/Release-1.12.0-FFCD59" alt="Release 1.12.0"></a></p>
 <p align="center"><a href="#demo">Demo</a> · <a href="#downloads">Download</a> · <a href="#features">Features</a> · <a href="#how-it-works">How it works</a> · <a href="#release-history">Release history</a></p>
 
 Halo makes file conversion part of a normal Windows drag-and-drop operation. Hold Caps Lock to open a golden radial menu, select a format, and drop the converted file at its destination.
@@ -18,7 +18,8 @@ https://github.com/user-attachments/assets/e83a86f7-2a46-4899-8956-3a67363ed3b5
 
 | Version | Windows x64 | Source |
 | --- | --- | --- |
-| **1.11.2** (latest) | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.11.2/Halo.exe) | [Source](https://github.com/eeliasi/Halo/releases/download/v1.11.2/Halo-radial-source.zip) |
+| **1.12.0** (latest) | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.12.0/Halo.exe) | [Source](https://github.com/eeliasi/Halo/releases/download/v1.12.0/Halo-radial-source.zip) |
+| 1.11.2 | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.11.2/Halo.exe) | [Source](https://github.com/eeliasi/Halo/releases/download/v1.11.2/Halo-radial-source.zip) |
 | 1.11.1 | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.11.1/Halo.exe) | [Source](https://github.com/eeliasi/Halo/releases/download/v1.11.1/Halo-radial-source.zip) |
 | 1.11.0 | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.11.0/Halo.exe) | [Source](https://github.com/eeliasi/Halo/releases/download/v1.11.0/Halo-radial-source.zip) |
 | 1.10.0 | [Halo.exe](https://github.com/eeliasi/Halo/releases/download/v1.10.0/Halo.exe) | [1.10.0 source](https://github.com/eeliasi/Halo/releases/download/v1.10.0/Halo-radial-source.zip) |
@@ -27,6 +28,17 @@ https://github.com/user-attachments/assets/e83a86f7-2a46-4899-8956-3a67363ed3b5
 [View all releases](https://github.com/eeliasi/Halo/releases).
 
 ## CAD conversion
+
+### Vector PDF export
+
+Drop one or more DWG or DXF files, including mixed batches. Each drawing becomes a separate single-page PDF. Duplicate names are numbered.
+
+- **PDF 1:1** uses drawing units and a custom sheet with a 10 mm margin. Print at Actual Size (100%). Unknown units or sheets over 14,400 points per side stop export.
+- **PDF A3** scales the drawing uniformly into a 10 mm margin and selects portrait or landscape. This option changes print scale.
+
+Halo plots visible, printable 2D model space. It supports lines, circles, arcs, ellipses, lightweight polylines with bulges, nested blocks, solid hatches, polygonal wipeouts and supported dimension graphics stored in blocks. Simple text uses Arial outlines. Paper layouts, custom plot styles, exact font matching and dashed line patterns are outside this version. Unsupported entities, patterned hatches or missing dimension graphics may stop export. Check dimensions before fabrication.
+
+### Drawing conversion
 
 Drag one DWG or DXF drawing into Halo and choose the opposite format. Select several drawings of the same format to get a folder of converted files. Processing stays local.
 
@@ -58,7 +70,7 @@ If Windows cannot complete the drop, Halo saves the output beside the source wit
 | Category | Examples |
 | --- | --- |
 | Images | PNG, JPEG, WebP, GIF, TIFF, HEIC, SVG, ICO, CUR |
-| CAD | DWG ↔ DXF |
+| CAD | DWG ↔ DXF, DWG/DXF → PDF |
 | Media | MP4, MOV, MKV, WebM, MP3, WAV, FLAC, AAC |
 | Documents | DOCX, PPTX, PDF, TXT, Markdown, HTML |
 | Archives | ZIP, 7Z, TAR, TAR.GZ, RAR input |
@@ -87,6 +99,7 @@ Semantic version numbers were assigned retrospectively to recovered Windows x64 
 
 | Version | Changes |
 | --- | --- |
+| [1.12.0](https://github.com/eeliasi/Halo/releases/tag/v1.12.0) | DWG and DXF to vector PDF, mixed batches, actual size and A3 fit |
 | [1.11.2](https://github.com/eeliasi/Halo/releases/tag/v1.11.2) | Verified DWG recovery ZIP and AC1021 style support |
 | [1.11.1](https://github.com/eeliasi/Halo/releases/tag/v1.11.1) | DXF visual-style compatibility and geometry verification |
 | [1.11.0](https://github.com/eeliasi/Halo/releases/tag/v1.11.0) | DWG ↔ DXF, batch drawings, key-free Release builds |

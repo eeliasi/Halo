@@ -1,5 +1,11 @@
 # Halo validation
 
+## 1.12.0 CAD PDF checks
+
+The Windows checks verify a 100 × 200 mm calibration, A3 portrait size, duplicate names, mixed drawing batches, stored dimension graphics and refusal of unitless 1:1 plots. Run the optional local check with `Halo.Checks.exe --cad-pdf sample.dwg sample.dxf empty-output-directory`.
+
+On a local millimeter drawing and its DXF, all four output sheets contained 263 vector paths and no raster images. A separate ezdxf-based comparison sampled 10,907 model points per output, including hatch boundaries and mirrored blocks. Maximum sampled deviation was below 0.001 mm at actual size and 0.003 mm in model coordinates on A3. This covers the test drawing, not arbitrary CAD files, printer settings or paper layouts.
+
 ## 1.11.2 CAD checks
 
 Run `dotnet run --project Halo.Checks -c Release -- --cad-audit drawing.dwg` to check the recovery ZIP and compare the extracted DXF with the DWG. A local AC1021 drawing included 270 entities, 25 visual styles, two detail view styles, two section view styles and one cell style map. All 36 pre-existing unresolved references retained their IDs. The original inside the ZIP matched byte for byte. An independent ezdxf 1.4.5 audit found no errors or repairs. Fourteen hatch arc endpoints wrapped by one turn. All 149 hatch arcs retained direction and sweep within numerical tolerance.
